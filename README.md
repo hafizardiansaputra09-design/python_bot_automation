@@ -41,4 +41,5 @@ A Python-based automated web scraper that tracks book listings from target websi
    TELEGRAM_CHAT_ID=your_chat_id_here
 
 5. Run the script:
+   ```bash
    python3 main.py
