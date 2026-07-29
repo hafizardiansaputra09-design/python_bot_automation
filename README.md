@@ -28,18 +28,21 @@ A Python-based automated web scraper that tracks book listings from target websi
    git clone [https://github.com/hafizardiansaputra09-design/python_bot_automation.git](https://github.com/hafizardiansaputra09-design/python_bot_automation.git)
    cd python_bot_automation
 
-2. Set up Virtual Environment:
+2. **Set up Virtual Environment:**
+   ```bash
    python3 -m venv venv
    source venv/bin/activate
 
-3. Install dependencies:
+3. **Install dependencies:**
+    ```bash
    pip install -r requirements.txt
 
-4. Configure Environment Variables:
+4. **Configure Environment Variables:**
    Create a .env file in the root directory:
+   ```env
    TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
    TELEGRAM_CHAT_ID=your_chat_id_here
 
-5. Run the script:
+5. **Run the script:**
    ```bash
    python3 main.py
