@@ -25,7 +25,7 @@ A Python-based automated web scraper that tracks book listings from target websi
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/hafizardiansaputra09-design/python_bot_automation.git](https://github.com/hafizardiansaputra09-design/python_bot_automation.git)
+   git clone https://github.com/hafizardiansaputra09-design/python_bot_automation.git
    cd python_bot_automation
 
 2. **Set up Virtual Environment:**
